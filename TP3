@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>mon cv</title>
+    <LINK rel="stylesheet" href="STYLE.CSS">
+  </head>
+  <body>
+
+    <div class="container">
+        <DIV CLASS="LEFT">
+        <img src="Screenshot 2026-04-10 180728.png">
+            <div>
+            <h1>SALAH EDDINE-SOUADI</h1>
+            </div>
+            <div>
+            <h2>CONTACT</h2>
+            <p>EMAIL:SALAHSOUADI04@gmail.com</p>
+            <p>TEL:0600906788</p>
+            <p>FIX:0599079076</p>
+            </div>
+            <div>
+                <h2>ADRESSE</h2>
+                <P>PAYS:MAROC</P>
+                <P>VILLE:OUARZAZATE</P>
+            </div>
+            </DIV>
+        </DIV>
+        <div CLASS="RIGHT">
+            <DIV>
+                <H2>PROFILE </H2>
+                <UL>
+                <LI>Jeune homme,curieux,cherche des opportunite pour developper mon statut.</LI>
+                </UL>
+            </DIV>
+            <div>
+                <h2>FORMATION</h2>
+                    <ul>
+                    <li>BAC SVT (2024/2025)</li>
+                    <li>LICENCE (en cours)</li>
+                    <li>AUTOCAD</li>
+                    <li>ADOBE PHOTOSHOP</li>
+                    <li>ADOBE PR</li>
+                    </ul>
+            </div>
+            <div>
+                <h2>COMPETENSE</h2>
+                <UL> 
+                    <li>DEVELOPPEUR WEB</li>
+                    <LI>GAMER</LI>
+                    <LI>BODY BUILDER</LI>
+
+                </UL>
+            <div>
+                <H2>LANGUES</H2>
+                <UL>
+                <LI>FRANCAIS</LI>
+                <LI>ENGLAIS</LI>
+                <LI>ARABE</LI>
+                </UL>
+            </DIV>
+        </div>
+    </div>   
+  </body>
+</html>
+
+
+-------------------------------------------------------------------------------------------------------------------------------------
+
+
+.CONTAINER{
+    display: flex;
+}
+.LEFT{
+    background-color: rgb(2, 11, 49);
+    padding:2%;
+    margin-right:450PX;
+    margin-left:400PX ;
+    border-radius: 1%;
+    color: azure;
+}
+.RIGHT{
+    background-color: rgb(255, 255, 255);
+    margin-right:450PX;
+    margin-left:400PX ;
+    padding:2%;
+    border-radius:1% ;
+}
+LI{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+H2{
+    text-align: center;
+}
+H1{
+    text-align: center;
+    padding-bottom:50px ;
+
+}
+body{
+    background-color: rgb(0, 0, 0);
+}
+img{
+    width:200px ;
+    height:200px;
+    margin-top: 10px;
+    margin-left:370px
+}
+
+
+
